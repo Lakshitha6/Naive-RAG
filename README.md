@@ -55,7 +55,7 @@ config/ → Centralized YAML settings
 
 ## 🛠 Setup & Installation
 ### 1. Clone the Repository
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Lakshitha6/Naive-RAG.git
 cd your-repo-name
 ### 2. Install Dependencies
 pip install langchain langchain-community langchain-groq langchain-huggingface chromadb pymupdf python-dotenv pyyaml
